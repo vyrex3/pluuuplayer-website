@@ -9,4 +9,4 @@ Die App-Dateien liegen als GitHub-Release-Anhänge mit festen Dateinamen:
 - `PluuuPlayer-Android.apk`
 - `PluuuPlayer-Windows.exe`
 
-Download-URLs: `https://github.com/vyrex3x/pluuuplayer-website/releases/latest/download/<filename>`
+Download-URLs: `https://github.com/vyrex3/pluuuplayer-website/releases/latest/download/<filename>`
