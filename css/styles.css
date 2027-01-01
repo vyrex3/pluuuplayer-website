@@ -699,9 +699,34 @@ section {
 }
 
 .stat-grid,
-.feature-grid {
+.feature-grid,
+.prio-grid,
+.catalog {
   display: grid;
   gap: 16px;
+}
+
+.catalog {
+  margin-top: 16px;
+}
+
+.catalog-card h3,
+.prio-grid h3 {
+  margin-bottom: 10px;
+}
+
+.catalog-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+}
+
+.catalog-list li + li {
+  margin-top: 7px;
+}
+
+.section-head a {
+  color: var(--gold-bright);
 }
 
 .stat {
@@ -798,7 +823,9 @@ section {
 
 @media (min-width: 760px) {
   .stat-grid,
-  .feature-grid {
+  .feature-grid,
+  .prio-grid,
+  .catalog {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -808,8 +835,13 @@ section {
     grid-template-columns: repeat(4, 1fr);
   }
 
-  .feature-grid {
+  .feature-grid,
+  .prio-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .catalog {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -870,6 +902,7 @@ section {
   .btn,
   .reveal,
   .feature-card,
+  .catalog-card,
   .download-card,
   .firetv-card,
   .theme-card,

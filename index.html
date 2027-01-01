@@ -5,16 +5,16 @@
   <meta name="google-site-verification" content="_QYftHRjCpBZmK_TYF4sUfRxwaDOfza6rzTnBryU6ds" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pluuu Player – Jellyfin-Player für iPhone, Fire TV und Windows</title>
-  <meta name="description" content="Pluuu Player ist ein Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Er spielt die Originaldateien vom Server ab, ohne Transcoding.">
+  <meta name="description" content="Pluuu Player ist ein Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien ohne Transcoding, dazu Live-TV, Tracker, Watch Party und Downloads.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0c0714">
   <link rel="canonical" href="https://pluuuplayer.com/">
   <meta property="og:url" content="https://pluuuplayer.com/">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Pluuu Player">
-  <meta property="og:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien vom Server, ohne Transcoding.">
+  <meta property="og:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien, Live-TV, Tracker und Watch Party.">
   <meta name="twitter:title" content="Pluuu Player">
-  <meta name="twitter:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien vom Server, ohne Transcoding.">
+  <meta name="twitter:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien, Live-TV, Tracker und Watch Party.">
   <meta property="og:image" content="https://pluuuplayer.com/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -40,6 +40,7 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Seite">
         <a href="#funktionen">Funktionen</a>
+        <a href="#alle-funktionen">Alle Funktionen</a>
         <a href="#bild-ton">Bild und Ton</a>
         <a href="#player">Player</a>
         <a href="#installieren">Installieren</a>
@@ -106,7 +107,7 @@
         </div>
         <div class="stat reveal">
           <span class="stat-icon" aria-hidden="true">▶</span>
-          <strong>0.19.0</strong>
+          <strong>0.20.1</strong>
           <span>Fassung im Quellcode</span>
         </div>
       </div>
@@ -117,7 +118,7 @@
         <div class="section-head reveal">
           <p class="kicker">Aus dem Quellcode</p>
           <h2>Was die App wirklich kann</h2>
-          <p>Die Liste folgt dem öffentlichen Quellcode von Pluuu Player, Fassung 0.19.0: Apple auf dem Branch für iOS, Windows und Android auf ihren eigenen Branches. Was der Code nicht hergibt, steht hier nicht als Funktion.</p>
+          <p>Die Liste folgt dem öffentlichen Quellcode von Pluuu Player, Fassung 0.20.1: Apple, Android und Windows auf den Branches zu dieser Fassung. Was der Code nicht hergibt, steht hier nicht als Funktion. Die vollständige Liste steht unter <a href="#alle-funktionen">Alle Funktionen</a>.</p>
         </div>
         <article class="card reveal" id="neu">
           <p class="kicker">Neu in 0.19.0</p>
@@ -142,7 +143,7 @@
           <article class="card feature-card reveal">
             <span class="feature-icon" aria-hidden="true">✦</span>
             <h3>Anime erkennen</h3>
-            <p class="muted">Ein Titel gilt als Anime beim Genre oder Schlagwort „Anime“, bei einer Kennung von AniList, AniDB oder MyAnimeList und in einer Videomediathek mit „Anime“ im Namen. Solche Titel fehlen dann unter Filme und Serien.</p>
+            <p class="muted">Ein Titel gilt als Anime beim Genre oder Schlagwort „Anime“, bei einer Kennung von AniList, AniDB oder MyAnimeList und in einer Videomediathek mit „Anime“ im Namen. Fehlt das am Titel, fragt die App den Server nach der Mediathek. Solche Titel fehlen dann unter Filme und Serien.</p>
             <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
           </article>
           <article class="card feature-card reveal">
@@ -271,7 +272,7 @@
         <div class="section-head reveal">
           <p class="kicker">Beim Schauen</p>
           <h2>Player, Verbinden und Tracker</h2>
-          <p>Diese Funktionen stehen im gemeinsamen App-Code der Fassung 0.19.0, mit den genannten Ausnahmen.</p>
+          <p>Diese Funktionen stehen im App-Code der Fassung 0.20.1, mit den genannten Ausnahmen.</p>
         </div>
         <div class="feature-grid">
           <article class="card feature-card reveal">
@@ -345,6 +346,281 @@
             <h3>Kleines Fenster</h3>
             <p class="muted">iPhone und iPad starten Bild-in-Bild. Android wechselt auf Handy und Tablet beim Verlassen der App in Bild-in-Bild, nicht am Fernseher. Windows hat ein kleines Fenster, das über den anderen bleibt. Am Apple TV gibt es Bild-in-Bild nicht.</p>
             <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip off">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alle-funktionen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Vollständige Liste</p>
+          <h2>Alle Funktionen aus dem Quellcode</h2>
+          <p>Stand 0.20.1, gelesen an den Einstellungen, Player-Menüs und Beschriftungen der App. Android gilt für Handy, Tablet, Android TV und Fire TV, soweit nichts anderes steht. Ein externer Player, Chromecast, eine Kindersicherung mit PIN und ein Musikmodus stehen nicht im Code.</p>
+        </div>
+
+        <div class="prio-grid">
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">DE</span>
+            <h3>Deutsche Tonspur</h3>
+            <p class="muted">Unter „Sprache“ lässt sich Deutsch wählen. Die App erkennt de, ger, deu, german und deutsch als dieselbe Spur. Ist „Erweiterte Suche &amp; Entdecken“ an und keine Sprache gesetzt, nimmt die Wiedergabe Deutsch.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♪</span>
+            <h3>Atmos und verlustfreier Ton</h3>
+            <p class="muted">Apple wandelt TrueHD und DTS nach PCM oder Dolby Digital Plus und kann Höhenkanäle für TrueHD Atmos und DTS:X rechnen. Windows und Android reichen Dolby und DTS durch, wenn das Gerät es annimmt. Verlustfreie Spuren tragen die Kennzeichnung Lossless.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◇</span>
+            <h3>Hochskalierung</h3>
+            <p class="muted">Nur bei SDR. Apple: aus, bis 720p, bis 1080p, scharf, Anime4K und Anime4K kräftig, ab iOS und tvOS 26. Windows zusätzlich NVIDIA RTX Video und Intel Video. Android rechnet mit Lanczos schärfer.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">15</span>
+            <h3>Sprung, Intro, nächste Folge</h3>
+            <p class="muted">Die Sprungweite ist 5, 10, 15 oder 30 Sekunden, voreingestellt 10. Intro, Rückblick, Werbung, Abspann und Vorschau lassen sich per Knopf oder automatisch überspringen. Am Ende wird die nächste Folge angeboten, auf Wunsch mit „Schaust du noch?“.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">☰</span>
+            <h3>Ton- und Untertitelmenü</h3>
+            <p class="muted">Im Player liegen Sprache, Tonspur, Untertitel, Verzögerung und die Suche im Netz in einem Menü. Dazu Lautsprecher, Klang, Qualität, Puffer und Hochskalierung, ohne den Film zu verlassen.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◎</span>
+            <h3>Trakt, WeTrakr und Live-TV</h3>
+            <p class="muted">Trakt, Simkl, WeTrakr, AniList und MyAnimeList tragen Gesehenes ein. Trakt, Simkl und WeTrakr merken sich die Stelle. Live-TV zeigt Sender und Programm, wenn Jellyfin einen Tuner oder eine Senderliste hat. Watch Party schaut gemeinsam über SyncPlay.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+        </div>
+
+        <div class="catalog">
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">▶</span>
+            <h3>Wiedergabe</h3>
+            <ul class="catalog-list">
+              <li>Originaldatei, Direct Play; kleinere Qualität nur auf Wunsch oder wenn das Gerät die Datei nicht schafft</li>
+              <li>Qualität: Original, 1080p mit 20 oder 10 Mbit/s, 720p, 480p, 360p</li>
+              <li>Puffer klein, normal, groß, sehr groß; am Apple TV zusätzlich „So viel wie möglich“</li>
+              <li>Quelle wählen: immer, bei mehreren Fassungen oder nie; Wechsel bleibt an derselben Stelle</li>
+              <li>Tempo von 0,5× bis 2×, unter Android ab 0,75×</li>
+              <li>Vorschaubilder beim Spulen, wenn der Server sie erzeugt hat</li>
+              <li>Kapitel, Folgen, Info, Quelle und bei Anime Charaktere im Player</li>
+              <li>Einschlaf-Timer: aus, am Ende des Titels oder nach 15 bis 120 Minuten</li>
+              <li>Nach einer Pause 3, 5, 10 oder 20 Sekunden zurück, oder aus</li>
+              <li>Anzeige über dem Film: aus, klein oder ausführlich, mit Bild- und Tonformat</li>
+              <li>Bildschirm füllen oder ganzes Bild zeigen</li>
+              <li>Kein Abspielen in einem externen Player; die App spielt selbst</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">▣</span>
+            <h3>Bild und Formate</h3>
+            <ul class="catalog-list">
+              <li>Apple spielt über AetherEngine 7.87.0, darunter MKV, MP4, M2TS, HEVC, AV1, TrueHD und DTS</li>
+              <li>Apple liest Dolby Vision, HDR10, HDR10+ und HLG; Profil 7 wird mit DolbyVisionFelCurves behandelt</li>
+              <li>Windows spielt mit libmpv und gpu-next: HDR10 und HLG, Dolby Vision wird umgerechnet</li>
+              <li>Android spielt H.264, HEVC, AV1, VP9 und weitere Codecs, wenn das Gerät sie meldet; sonst wandelt der Server um</li>
+              <li>Android zeigt Dolby Vision nur, wenn das Gerät den Codec meldet</li>
+              <li>Hochskalierung lässt HDR und Dolby Vision unverändert</li>
+              <li>Anime kann die App erkennen und dann Anime4K wählen</li>
+              <li>Am Android- und Fire-TV-Fernseher lässt sich die Bildrate an den Film anpassen</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">♪</span>
+            <h3>Ton</h3>
+            <ul class="catalog-list">
+              <li>Tonspur im Player wechseln und zeitlich verschieben</li>
+              <li>Bevorzugte Sprache: Standard der Datei oder Deutsch, Englisch, Französisch, Spanisch, Italienisch, Japanisch, Koreanisch, Türkisch, Polnisch, Russisch</li>
+              <li>Lautsprecher automatisch, Stereo 2.0, 5.1, 7.1 oder Dolby Atmos</li>
+              <li>Stimmen lauter um 3, 6 oder 9 dB; Nachtmodus</li>
+              <li>Apple: Raumklang für Kopfhörer; DTS und TrueHD nach PCM ohne Verlust oder Dolby Digital Plus 5.1</li>
+              <li>Apple TV: an den Receiver durchreichen, aus, Dolby Digital und Plus, oder Dolby und DTS-HD</li>
+              <li>Windows: Ton an Receiver durchreichen, Dolby Atmos automatisch ausgeben, DTS nach PCM oder Dolby Digital 5.1</li>
+              <li>Android: Ton durchreichen ist voreingestellt; sonst decodiert FFmpeg; Stereo auf alle Lautsprecher verteilen</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">Aa</span>
+            <h3>Untertitel</h3>
+            <ul class="catalog-list">
+              <li>Untertitel aus oder in derselben Sprachliste wie die Tonspur</li>
+              <li>Spur im Player wählen, zeitlich verschieben, Größe und Darstellung einstellen</li>
+              <li>Suche im Netz auf Deutsch, Englisch oder Japanisch, wenn der Server das erlaubt</li>
+              <li>Apple zeigt SRT, ASS, SSA, WebVTT, PGS, DVD und DVB; ASS liegt oben, mittig oder unten</li>
+              <li>Windows behält bei ASS Farben und Lage</li>
+              <li>Android zeigt SRT, ASS, WebVTT, PGS, DVD, DVB und TTML</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">▷</span>
+            <h3>Serien, Folgen und Weiterschauen</h3>
+            <ul class="catalog-list">
+              <li>Staffeln und Folgen, Weiterschauen, als Nächstes, von vorn oder weiter ab der gemerkten Stelle</li>
+              <li>Nächste Folge automatisch abspielen, voreingestellt an</li>
+              <li>„Schaust du noch?“ nie oder nach 3, 4, 6 oder 10 Folgen</li>
+              <li>Intro und Rückblick sowie Abspann und Vorschau: Knopf, automatisch oder nichts</li>
+              <li>Knöpfe „Intro überspringen“, „Rückblick überspringen“, „Werbung überspringen“, „Abspann überspringen“, „Vorschau überspringen“</li>
+              <li>Am Abspann wird der Knopf zur nächsten Folge</li>
+              <li>Staffel als gesehen markieren, einzelne Titel als gesehen, ungesehen oder Favorit</li>
+              <li>Zufällige Folge, Trailer und Extras</li>
+              <li>Fortschritt geht an den Jellyfin-Server; ohne Netz merkt sich die App die Stelle und meldet sie später</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">▤</span>
+            <h3>Mediathek, Suche und Filter</h3>
+            <ul class="catalog-list">
+              <li>Start mit Weiterschauen, als Nächstes und den Bereichen der Mediathek</li>
+              <li>Filme, Serien, Anime, Live-TV, Favoriten und Ordner</li>
+              <li>Anime-Erkennung über Genre, Schlagwort, AniList, AniDB, MyAnimeList, den Namen der Mediathek und in 0.20.1 über die Mediathek des Servers</li>
+              <li>Suche nach Filmen, Serien, Schauspielern und Genres; Satzzeichen und Akzente stören nicht; Staffel und Folge werden verstanden</li>
+              <li>Zuletzt gesucht, Vorschläge, Stöbern nach Genre</li>
+              <li>Sortieren nach Name, neu dazugekommen, Bewertung oder Jahr, auch umgekehrt</li>
+              <li>Filter: alle, ungesehen, angefangen, gesehen, Favoriten, Genre, Jahr, Altersfreigabe</li>
+              <li>Playlists und Sammlungen, alle abspielen oder zufällig</li>
+              <li>Die Altersfreigabe ist ein Filter, keine PIN und kein Kinderkonto</li>
+              <li>Reine Musiklisten spielt die App nicht</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">◉</span>
+            <h3>Live-TV und Aufnahmen</h3>
+            <ul class="catalog-list">
+              <li>Senderliste, Jetzt, Programm, Lieblingssender und Sendersuche</li>
+              <li>Programm mit früher, jetzt, später, heute und morgen</li>
+              <li>Einschalten, voriger und nächster Sender, zurück zum laufenden Bild</li>
+              <li>Auf Apple-Geräten reicht das Rückspulfenster 600 Sekunden zurück</li>
+              <li>Aufnehmen, Aufnahme beenden, ganze Serie aufnehmen</li>
+              <li>Aufnahmen: läuft gerade, geplant, fertig</li>
+              <li>Darf der Benutzer auf dem Server nicht aufnehmen, schreibt nur Windows den laufenden Sender lokal mit</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">↓</span>
+            <h3>Downloads und offline</h3>
+            <ul class="catalog-list">
+              <li>Titel oder ganze Staffel laden, Qualität jedes Mal fragen, beste Qualität, bis 1080p oder kleinste Datei</li>
+              <li>Nur im WLAN laden auf iPhone, iPad und Android</li>
+              <li>Windows wählt einen eigenen Speicherort</li>
+              <li>Anhalten, fortsetzen, erneut versuchen, abspielen, löschen</li>
+              <li>Quellen, die es nur als Stream gibt, lassen sich nicht laden</li>
+              <li>Downloads fehlen auf Apple TV</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip off">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">◎</span>
+            <h3>Tracker und Erkunden</h3>
+            <ul class="catalog-list">
+              <li>Anmeldung bei Trakt, Simkl, WeTrakr, AniList und MyAnimeList</li>
+              <li>Gesehenes automatisch eintragen, ab 80 Prozent der Laufzeit</li>
+              <li>Weiterschauen an der Stelle von Trakt, Simkl oder WeTrakr</li>
+              <li>Omniphile läuft über Trakt</li>
+              <li>Fehlt die Client-ID in der gebauten App, steht der Dienst auf „Noch nicht freigeschaltet“</li>
+              <li>Erkunden zeigt Kataloge von Trakt, Simkl, WeTrakr und AniList: Merkliste, demnächst, empfohlen, angesagt, beliebt</li>
+              <li>MyAnimeList trägt ein, hat aber keine eigenen Katalogzeilen unter Erkunden</li>
+              <li>Filter: alles, Filme, Serien, auf meinem Server, überrasch mich, Wünsche, Trakt-Bibliothek</li>
+              <li>Merkliste setzen und mit 1 bis 10 bewerten</li>
+              <li>„Erweiterte Suche &amp; Entdecken“ braucht die Servererweiterung „Pluuu Entdecken“ und ist von Haus aus aus</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">＋</span>
+            <h3>Wünsche</h3>
+            <ul class="catalog-list">
+              <li>Seerr verbinden, mit Jellyfin oder mit Schlüssel</li>
+              <li>Radarr und Sonarr verbinden, mit Qualität, Ordner und eigenem Ordner für Anime</li>
+              <li>Film oder Serie wünschen, Staffeln wählen, Wunsch zurücknehmen</li>
+              <li>Stand: wartet auf Freigabe, wird gesucht, lädt, ist da</li>
+              <li>Direkt zu Radarr oder Sonarr hinzufügen</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">⌘</span>
+            <h3>Verbinden und Watch Party</h3>
+            <ul class="catalog-list">
+              <li>Watch Party eröffnen oder mit einem Code aus fünf Zeichen beitreten</li>
+              <li>Code kopieren, auf iPhone, iPad und Android-Handy auch teilen</li>
+              <li>Party verlassen und wieder einsteigen; alle am selben Server mit SyncPlay</li>
+              <li>Andere Geräte steuern: Pause, Spulen, Lautstärke, nächste Folge, Sender, Sprache, Untertitel, Quelle</li>
+              <li>Pfeiltasten der Fernbedienung nur, wenn das Zielgerät sie annimmt, etwa Android TV</li>
+              <li>Auf iPhone, iPad, Android-Handy und Windows: auf einem anderen Gerät weiterschauen</li>
+              <li>Andere Geräte dürfen steuern, solange die App offen ist und die Freigabe an bleibt</li>
+              <li>Kein Chromecast und kein AirPlay als eigener Cast-Weg; die Steuerung läuft über Jellyfin</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">☺</span>
+            <h3>Konten und Anmeldung</h3>
+            <ul class="catalog-list">
+              <li>Serveradresse, Benutzername und Passwort oder Quick Connect</li>
+              <li>Am Apple TV und am Android-Fernseher QR-Code zum Anmelden mit dem Handy</li>
+              <li>Gemerkte Konten, Konto wechseln oder hinzufügen, abmelden</li>
+              <li>Mehrere Jellyfin-Benutzer, keine getrennten Profile innerhalb eines Kontos</li>
+              <li>AniList am Fernseher über eine Seite im Heimnetz oder über die Handy-App</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">✦</span>
+            <h3>Aussehen, Figur und Bedienung</h3>
+            <ul class="catalog-list">
+              <li>14 Stile: Cartoon, Dark, Ultra Dark, Anime, Manga, Modern, Glas, Retro, Cyber, Weltraum, Kino, Grusel, Candy, Skizze</li>
+              <li>Farbthemen, eigene Farben, Knopfform und Knopfstil, Muster, dicke Konturen</li>
+              <li>Animationen viele, wenige oder keine; bewegte Hintergründe mit Tempo und Menge</li>
+              <li>Eigene Figur: Name, Kostüm, Kopf, Brille, Augen, Muster, Bewegung, Sprechblasen</li>
+              <li>Player gestalten: Knopfgröße, Zeitleiste, Sprungweite, Farben, Untertitel</li>
+              <li>Oberfläche auf Deutsch</li>
+              <li>Apple TV mit Siri Remote, Android TV und Fire TV mit Steuerkreuz</li>
+              <li>Windows mit Tastenkürzeln für Player und Mediathek</li>
+              <li>Eigene Tastatur mit Umlauten auf iPhone, Apple TV und Android, nicht auf dem iPad</li>
+              <li>Bild-in-Bild auf iPhone, iPad und Android-Handy oder Tablet, nicht am Fernseher und nicht am Apple TV</li>
+              <li>Windows: kleines Fenster im Vordergrund</li>
+              <li>Discord nur unter Windows: aus, nur Pluuu Player, oder Titel und Poster</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+
+          <article class="card catalog-card reveal">
+            <span class="feature-icon" aria-hidden="true">♫</span>
+            <h3>Liederkennung, Charaktere und Updates</h3>
+            <ul class="catalog-list">
+              <li>Im Player das laufende Lied erkennen; Apple fragt zuerst Shazam, sonst AudD; Windows und Android fragen AudD</li>
+              <li>Eigener AudD-Schlüssel; ohne Schlüssel zehn Lieder am Tag</li>
+              <li>Charaktere von AniList bei Anime, mit Spoiler-Schutz und übersetzten Texten</li>
+              <li>Hinweis, wenn eine neue Version da ist</li>
+              <li>Windows aktualisiert sich selbst; Android und Fire TV laden die neue APK; Apple zeigt den Weg zu dieser Seite</li>
+              <li>Open-Source-Lizenzen in den Einstellungen</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
           </article>
         </div>
       </div>
