@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pluuu Player – Jellyfin-Player für iPhone, Fire TV und Windows</title>
+  <meta name="description" content="Pluuu Player ist ein Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Er spielt die Originaldateien vom Server ab, ohne Transcoding.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0c0714">
+  <link rel="canonical" href="https://pluuuplayer.com/">
+  <meta property="og:url" content="https://pluuuplayer.com/">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Pluuu Player">
+  <meta property="og:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien vom Server, ohne Transcoding.">
+  <meta name="twitter:title" content="Pluuu Player">
+  <meta name="twitter:description" content="Jellyfin-Player für iPhone, iPad, Apple TV, Android, Fire TV und Windows. Originaldateien vom Server, ohne Transcoding.">
+  <meta property="og:image" content="https://pluuuplayer.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#oben">
+        <img src="assets/icon-256.png" width="40" height="40" alt="">
+        <span>Pluuu Player</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true"></span>
+        <span class="visually-hidden">Menü</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Seite">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#bild-ton">Bild und Ton</a>
+        <a href="#player">Player</a>
+        <a href="#installieren">Installieren</a>
+        <a href="#download">Download</a>
+        <a href="#firetv">Fire TV</a>
+        <a href="#luecken">Lücken</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="oben">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Jellyfin-Player von Kevin</p>
+          <h1>Die Originaldatei. <em>Ohne Transcoding.</em></h1>
+          <p class="lead">Pluuu Player spielt die Dateien direkt von deinem Jellyfin-Server ab, so wie sie dort liegen. Für iPhone, iPad, Apple TV, Android, Fire TV und Windows 10 und 11.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#download">Herunterladen</a>
+            <a class="btn btn-ghost" href="#funktionen">Alle Funktionen</a>
+          </div>
+          <ul class="platforms">
+            <li>iPhone</li>
+            <li>iPad</li>
+            <li>Apple TV</li>
+            <li>Android</li>
+            <li>Fire TV</li>
+            <li>Windows</li>
+          </ul>
+        </div>
+        <div class="hero-visual" data-parallax>
+          <img class="hero-icon" src="assets/icon.png" width="280" height="280" alt="App-Symbol von Pluuu Player: eine lila Pflaume mit Play-Zeichen">
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap banner" data-parallax>
+      <img
+        src="assets/topshelf-wide.jpg"
+        srcset="assets/topshelf-960.jpg 960w, assets/topshelf-wide.jpg 1920w"
+        sizes="(max-width: 760px) 100vw, 1120px"
+        width="1920"
+        height="596"
+        alt="Apple-TV-Banner von Pluuu Player mit Maskottchen und Schriftzug">
+    </div>
+
+    <section class="stats" aria-label="Zahlen aus dem Quellcode">
+      <div class="wrap stat-grid">
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">▣</span>
+          <strong data-count="4">4</strong>
+          <span>Plattform-Fassungen</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">◈</span>
+          <strong data-count="14">14</strong>
+          <span>Stile</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">◎</span>
+          <strong data-count="5">5</strong>
+          <span>Tracker</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">▶</span>
+          <strong>0.19.0</strong>
+          <span>Fassung im Quellcode</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="funktionen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Aus dem Quellcode</p>
+          <h2>Was die App wirklich kann</h2>
+          <p>Die Liste folgt dem öffentlichen Quellcode von Pluuu Player, Fassung 0.19.0: Apple auf dem Branch für iOS, Windows und Android auf ihren eigenen Branches. Was der Code nicht hergibt, steht hier nicht als Funktion.</p>
+        </div>
+        <article class="card reveal" id="neu">
+          <p class="kicker">Neu in 0.19.0</p>
+          <h3>Was diese Fassung dazubringt</h3>
+          <p class="muted">Die App sagt Bescheid, wenn es eine neue Version gibt. Unter Windows aktualisiert sie sich selbst. Auf Android und Fire TV lädt sie die neue APK, installiert wird nach Zustimmung. Auf Apple-Geräten zeigt sie den Weg zu dieser Seite. Vorschläge, deren Quelle der Server erst beim Abspielen prüft, bekommen jetzt genug Zeit. Eingabefelder am Apple TV sind lesbar, und die Meldung zur Servererweiterung bleibt nicht mehr stehen.</p>
+        </article>
+        <p class="legend reveal"><span class="chip on">iPhone und iPad</span> <span class="chip on">Apple TV</span> <span class="chip on">Windows</span> <span class="chip on">Android</span> <span class="chip off">nicht auf dieser Plattform</span></p>
+
+        <div class="feature-grid">
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▶</span>
+            <h3>Original abspielen</h3>
+            <p class="muted">Standard ist die Originaldatei, Direct Play. Kleinere Fassungen rechnet der Server nur, wenn du eine niedrigere Qualität wählst oder das Gerät die Datei nicht selbst schafft.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▤</span>
+            <h3>Mediathek</h3>
+            <p class="muted">Bereiche für Filme, Serien, Anime, Live-TV und Favoriten. Dazu Weiterschauen, als Nächstes, Filter, Playlists und Sammlungen. Reine Musiklisten spielt die App nicht.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">✦</span>
+            <h3>Anime erkennen</h3>
+            <p class="muted">Ein Titel gilt als Anime beim Genre oder Schlagwort „Anime“, bei einer Kennung von AniList, AniDB oder MyAnimeList und in einer Videomediathek mit „Anime“ im Namen. Solche Titel fehlen dann unter Filme und Serien.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">⌕</span>
+            <h3>Suche und Stöbern</h3>
+            <p class="muted">Die Suche ignoriert Satzzeichen und Akzente, kennt den Originaltitel und versteht Angaben wie Staffel und Folge. Filter gibt es für Stand, Favoriten, Jahr und Altersfreigabe.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◉</span>
+            <h3>Live-TV</h3>
+            <p class="muted">Sender, Programm und Umschalten, wenn Jellyfin einen Tuner oder eine Senderliste hat. Auf Apple-Geräten setzt der Player ein Rückspulfenster von 600 Sekunden. Unter Windows reicht der Zwischenspeicher etwa zehn Minuten zurück.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">●</span>
+            <h3>Aufnahmen</h3>
+            <p class="muted">Geplante, laufende und fertige Aufnahmen liegen auf dem Server. Aufnehmen geht auch, wenn die App zu ist. Darf der Benutzer das nicht, schreibt nur die Windows-App den laufenden Sender selbst mit.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">↓</span>
+            <h3>Downloads und offline</h3>
+            <p class="muted">Downloads holen eine Fassung der Datei, mit Wahl der Qualität. Ohne Verbindung merkt sich die App die Stelle und meldet sie später. Quellen, die es nur als Stream gibt, lassen sich nicht laden. Auf Apple TV fehlen Downloads.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip off">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">⇄</span>
+            <h3>Mehrere Fassungen</h3>
+            <p class="muted">Vor dem Start kann die App nach der Fassung fragen, immer, nur bei mehreren oder nie. Ein Wechsel bleibt an derselben Stelle.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bild-ton">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Wiedergabe</p>
+          <h2>Bild, Ton und Hochskalierung</h2>
+          <p>Jede Plattform spielt mit einer eigenen Engine. Die Formate unterscheiden sich deshalb, und die Seite nennt sie getrennt.</p>
+        </div>
+
+        <div class="format-grid">
+          <article class="card reveal">
+            <p class="kicker">Apple</p>
+            <h3>AetherEngine 7.87.0</h3>
+            <ul>
+              <li>Direct Play für die Container und Codecs, die das Geräteprofil an Jellyfin meldet, darunter MKV, MP4, M2TS, HEVC, AV1, TrueHD und DTS</li>
+              <li>Qualitätsangaben lesen Dolby Vision, HDR10, HDR10+ und HLG aus der Datei</li>
+              <li>HDR und Dolby Vision bleiben beim Hochskalieren unverändert</li>
+              <li>Für Dolby Vision Profil 7 ist das Merkmal DolbyVisionFelCurves eingeschaltet</li>
+              <li>Höhenkanäle für TrueHD Atmos und DTS:X sind als Merkmale der Engine eingeschaltet</li>
+            </ul>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="kicker">Windows</p>
+            <h3>libmpv mit gpu-next</h3>
+            <ul>
+              <li>gpu-next gibt HDR10 aus und rechnet Dolby Vision um</li>
+              <li>Die Anzeige unterscheidet HDR10, HLG und SDR am Ausgang</li>
+              <li>Hochskalierung nur bei SDR: Lanczos, scharf mit EWA-Lanczos, Anime4K, NVIDIA RTX Video oder Intel Video</li>
+              <li>Fehlt die Grafikkarte für RTX oder Intel, nimmt die App Lanczos</li>
+            </ul>
+            <p class="chips"><span class="chip on">Windows</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="kicker">Android</p>
+            <h3>Media3 und der Chip des Geräts</h3>
+            <ul>
+              <li>H.264, HEVC, AV1, VP9 und weitere Codecs nur, wenn das Gerät sie meldet. Sonst wandelt der Server um</li>
+              <li>Dolby Vision nur, wenn das Gerät den Codec meldet</li>
+              <li>Kleine SDR-Videos lassen sich mit Lanczos schärfer hochrechnen</li>
+              <li>Eine NVIDIA SHIELD kann selbst hochrechnen. Die App verweist dafür auf die Geräteeinstellung und rechnet dann nicht noch einmal</li>
+              <li>Am Fernseher kann die App die Bildrate an den Film anpassen</li>
+            </ul>
+            <p class="chips"><span class="chip on">Android</span></p>
+          </article>
+        </div>
+
+        <div class="feature-grid" style="margin-top:16px">
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◇</span>
+            <h3>Hochskalierung auf Apple</h3>
+            <p class="muted">Nur SDR, ab iOS und tvOS 26. Stufen: aus, bis 720p, bis 1080p, scharf mit Lanczos und EWA-Lanczos, Anime4K und Anime4K kräftig. Bis 720p und bis 1080p lassen den Skalierer der Engine auf automatisch. Die Apple-Beschreibung nennt diesen Weg Super Resolution. Anime kann die App am Genre erkennen und dann Anime4K wählen.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♪</span>
+            <h3>Ton auf Apple</h3>
+            <p class="muted">DTS und TrueHD wandelt die App in PCM oder Dolby Digital Plus um. Dazu Lautsprecher 2.0, 5.1 und 7.1, lautere Stimmen, Nachtmodus und Raumklang für Kopfhörer. Am Apple TV kann Dolby Digital, Digital Plus und DTS-HD an einen Receiver gehen. TrueHD bleibt dort PCM.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♪</span>
+            <h3>Ton unter Windows</h3>
+            <p class="muted">Mit Durchreichen gehen AC-3, E-AC-3, DTS-HD und TrueHD unverändert hinaus, samt Atmos und DTS:X, wenn das Ausgabegerät es annimmt. Ohne Durchreichen decodiert die App und kann Lautsprecher, Upmix, Stimmen und Nachtmodus rechnen. DTS lässt sich nach PCM oder Dolby Digital wandeln.</p>
+            <p class="chips"><span class="chip on">Windows</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♪</span>
+            <h3>Ton auf Android</h3>
+            <p class="muted">Durchreichen ist voreingestellt: Dolby und DTS gehen unverändert an Fernseher oder Receiver, wenn die Verbindung es erlaubt. Sonst rechnet der eingebaute FFmpeg-Decoder um. DTS lässt sich nach PCM oder Dolby Digital wandeln. Upmix, Stimmen und Nachtmodus rechnet die App selbst. M2TS von der Disc kann Media3 nicht lesen.</p>
+            <p class="chips"><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">Aa</span>
+            <h3>Untertitel</h3>
+            <p class="muted">Apple zeigt SRT, ASS, SSA, WebVTT, PGS, DVD und DVB. ASS liegt oben, mittig oder unten. Windows behält bei ASS Farben und Lage. Android zeigt SRT, ASS, WebVTT, PGS, DVD, DVB und TTML. Überall lassen sich Untertitel verschieben und, wenn der Server es erlaubt, im Netz suchen.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">☰</span>
+            <h3>Qualität und Puffer</h3>
+            <p class="muted">Neben dem Original gibt es kleinere Stufen, die der Server umrechnet. Der Puffer reicht von klein bis sehr groß. Nur am Apple TV kann er so viel wie möglich vorausladen. Android kann Downloads auf WLAN beschränken, iPhone und iPad ebenfalls.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="player">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Beim Schauen</p>
+          <h2>Player, Verbinden und Tracker</h2>
+          <p>Diese Funktionen stehen im gemeinsamen App-Code der Fassung 0.19.0, mit den genannten Ausnahmen.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▷</span>
+            <h3>Komfort im Player</h3>
+            <p class="muted">Vorschaubilder beim Spulen, wenn der Server sie erzeugt hat. Einschlaf-Timer, „Schaust du noch?“, Rücksprung nach einer Pause, nächste Folge, Intro und Abspann, Kapitel, Folgen, Trailer und Extras, Zufallswiedergabe und eine kleine oder ausführliche Anzeige über dem Film.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♫</span>
+            <h3>Liederkennung</h3>
+            <p class="muted">Die Note im Player erkennt das laufende Lied. Auf Apple fragt die App zuerst Shazam, sonst AudD. Windows und Android fragen AudD. Das ist kein Musikmodus für die Mediathek.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">⌘</span>
+            <h3>Andere Geräte steuern</h3>
+            <p class="muted">Mit demselben Benutzer am selben Server kann ein Gerät ein anderes steuern, solange die App offen ist und die Steuerung erlaubt bleibt. Die Verbindung läuft über den Jellyfin-Server.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◎</span>
+            <h3>Watch Party</h3>
+            <p class="muted">Gemeinsames Schauen über SyncPlay von Jellyfin. Die Gruppe heißt Pluuu und einem Code aus fünf Zeichen. Alle müssen am selben Server sein und SyncPlay dürfen.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">☺</span>
+            <h3>Charaktere</h3>
+            <p class="muted">Figuren kommen von AniList, gefunden über die Kennung oder den genauen Titel. Passt nichts sicher, zeigt die App nichts. Öffentliche Figurentexte können übersetzt werden.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">＋</span>
+            <h3>Wünsche und Entdecken</h3>
+            <p class="muted">Fehlende Filme und Serien lassen sich bei Seerr, Radarr oder Sonarr wünschen. „Erweiterte Suche und Entdecken“ zeigt Titel außerhalb der Bibliothek, braucht aber die Servererweiterung „Pluuu Entdecken“ und ist von Haus aus aus.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">☰</span>
+            <h3>Tracker</h3>
+            <p class="muted">Anmeldung in der App bei Trakt, Simkl, WeTrakr, AniList und MyAnimeList. Gesehenes wird beim Schauen eingetragen. Fehlt die öffentliche Client-ID in der gebauten App, zeigt sie den Dienst als noch nicht freigeschaltet. Omniphile läuft über Trakt.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▦</span>
+            <h3>Erkunden</h3>
+            <p class="muted">Kataloge von Trakt, Simkl, WeTrakr und AniList, mit öffentlichen Listen und nach der Anmeldung mit Merkliste, Vorschlägen und Suche. Die App erkennt Titel auf dem eigenen Server wieder.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▣</span>
+            <h3>Discord</h3>
+            <p class="muted">Unter Windows kann Discord zeigen, dass Pluuu Player läuft, oder Titel und Poster. Die Anzeige ist anfangs aus. Auf Apple und Android gibt es diesen Weg nicht.</p>
+            <p class="chips"><span class="chip off">iPhone und iPad</span><span class="chip off">Apple TV</span><span class="chip on">Windows</span><span class="chip off">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">☺</span>
+            <h3>Konten und Anmeldung</h3>
+            <p class="muted">Mehrere Konten lassen sich wechseln. Am Apple TV und am Android-Fernseher steht neben dem Code ein QR-Code. AniList kann dort über eine Seite im Heimnetz oder über die Handy-App angemeldet werden.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">⚙</span>
+            <h3>Einstellungen</h3>
+            <p class="muted">Quelle, Qualität, Puffer, Tonspur, Untertitelsprache, Bild und Ton, Downloads, Tracker, Wünsche, Liederkennung und ob andere Geräte steuern dürfen. Der Player hat ein eigenes Aussehen, unabhängig vom Rest der App.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip on">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">▢</span>
+            <h3>Kleines Fenster</h3>
+            <p class="muted">iPhone und iPad starten Bild-in-Bild. Android wechselt auf Handy und Tablet beim Verlassen der App in Bild-in-Bild, nicht am Fernseher. Windows hat ein kleines Fenster, das über den anderen bleibt. Am Apple TV gibt es Bild-in-Bild nicht.</p>
+            <p class="chips"><span class="chip on">iPhone und iPad</span><span class="chip off">Apple TV</span><span class="chip on">Windows</span><span class="chip on">Android</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aussehen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Aussehen</p>
+          <h2>14 Stile, Muster und Figuren</h2>
+          <p>Cartoon, Dark, Ultra Dark, Anime, Manga, Modern, Glas, Retro, Cyber, Weltraum, Kino, Grusel, Candy und Skizze. Dazu Knopfformen, Muster, bewegte Hintergründe und eine eigene Figur. Die Maskottchen hier sind die Anime- und die Kino-Fassung.</p>
+        </div>
+        <div class="theme-grid">
+          <article class="card theme-card reveal">
+            <img src="assets/mascot-anime.png" width="512" height="512" alt="Maskottchen von Pluuu Player im Anime-Look mit Stirnband">
+            <div>
+              <h3>Anime</h3>
+              <p class="muted">Das Pflaumen-Maskottchen mit Stirnband und Sternen in den Augen.</p>
+            </div>
+          </article>
+          <article class="card theme-card reveal">
+            <img src="assets/mascot-cinema.png" width="512" height="512" alt="Maskottchen von Pluuu Player im Kino-Look mit 3D-Brille">
+            <div>
+              <h3>Kino</h3>
+              <p class="muted">Dieselbe Figur mit 3D-Brille und Fliege, auf dunklem Grund.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="installieren">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Installation</p>
+          <h2>So kommt die App aufs Gerät</h2>
+          <p>iPhone, iPad und Apple TV bekommen eine unsignierte IPA. Android bekommt die APK. Windows bekommt die Installationsdatei.</p>
+        </div>
+        <div class="steps">
+          <article class="card step reveal">
+            <h3>iPhone und iPad</h3>
+            <p class="muted">Die IPA unter Windows mit einem Sideloading-Programm wie Sideloadly installieren. Mit einer kostenlosen Apple-ID läuft die Signatur nach 7 Tagen ab und muss neu gesetzt werden.</p>
+          </article>
+          <article class="card step reveal">
+            <h3>Apple TV</h3>
+            <p class="muted">Die Apple-TV-IPA ist ebenfalls unsigniert und lässt sich sideloaden. Ohne Sideloading geht es über TestFlight. Dafür ist das Apple Developer Program nötig.</p>
+          </article>
+          <article class="card step reveal">
+            <h3>Windows 10 und 11</h3>
+            <p class="muted">Die Datei PluuuPlayer-Windows.exe herunterladen und starten. Sie ist unsigniert, deshalb kann Windows vor dem Start warnen. Für Windows 10 und 11, 64 Bit. Danach kann sich die App selbst aktualisieren.</p>
+          </article>
+          <article class="card step reveal">
+            <h3>Android</h3>
+            <p class="muted">Die APK herunterladen und öffnen. Android muss Installationen aus unbekannten Quellen erlauben, sonst bricht die Installation ab. Die Freigabe gilt für den Browser oder die Datei-App, mit der du die APK öffnest. Dieselbe APK ist für Handy, Tablet, Fire TV und Android TV gedacht. Für den Fire TV Stick steht der Weg über Downloader unter <a href="#firetv">Fire TV</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Download</p>
+          <h2>Die aktuelle Fassung holen</h2>
+          <p>iPhone, iPad, Apple TV und Android laden Fassung 0.20.1. Windows bleibt bei Fassung 0.19.0. Fire TV Stick und Android TV nutzen dieselbe Android-APK.</p>
+        </div>
+        <div class="download-grid">
+          <article class="card download-card reveal">
+            <h3>iPhone und iPad</h3>
+            <p>Unsignierte IPA, danach sideloaden.</p>
+            <a class="btn btn-gold" data-download="ios" href="https://github.com/vyrex3x/pluuuplayer-website/releases/latest/download/PluuuPlayer-iOS.ipa" download="PluuuPlayer-iOS.ipa">Version 0.20.1 · 17,7 MB</a>
+          </article>
+          <article class="card download-card reveal">
+            <h3>Apple TV</h3>
+            <p>Unsignierte IPA für Apple TV.</p>
+            <a class="btn btn-gold" data-download="appletv" href="https://github.com/vyrex3x/pluuuplayer-website/releases/latest/download/PluuuPlayer-AppleTV.ipa" download="PluuuPlayer-AppleTV.ipa">Version 0.20.1 · 18,6 MB</a>
+          </article>
+          <article class="card download-card reveal">
+            <h3>Windows</h3>
+            <p>Für Windows 10 und 11, 64 Bit. Die Datei ist unsigniert.</p>
+            <a class="btn btn-gold" data-download="windows" href="https://github.com/vyrex3x/pluuuplayer-website/releases/latest/download/PluuuPlayer-Windows.exe" download="PluuuPlayer-Windows.exe">Version 0.19.0 · 108,2 MB</a>
+          </article>
+          <article class="card download-card reveal">
+            <h3>Android</h3>
+            <p>APK für Android. Installation aus unbekannten Quellen erlauben.</p>
+            <a class="btn btn-gold" data-download="android" href="https://github.com/vyrex3x/pluuuplayer-website/releases/latest/download/PluuuPlayer-Android.apk" download="PluuuPlayer-Android.apk">Version 0.20.1 · 10,6 MB</a>
+          </article>
+          <article class="card download-card reveal">
+            <h3>Fire TV</h3>
+            <p>Fire TV Stick und Android TV, Version 0.20.1. Installation mit Downloader und dem Code 8832421.</p>
+            <a class="btn btn-gold" href="#firetv">Code 8832421</a>
+          </article>
+        </div>
+
+        <article class="card firetv-card reveal" id="firetv">
+          <div class="firetv-copy">
+            <p class="kicker">Fire TV</p>
+            <h3>Fire TV Stick und Android TV</h3>
+            <p>Pluuu Player 0.20.1 lässt sich auf Amazon Fire TV und Android TV installieren. Die APK hat einen Eintrag für den Fernseher-Startbildschirm und ein TV-Banner. Auf dem Fire TV Stick geht das mit der kostenlosen App „Downloader“ von AFTVnews.</p>
+            <p class="chips"><span class="chip on">Fire TV</span><span class="chip on">Android TV</span></p>
+            <ol class="firetv-steps">
+              <li>Im Amazon Appstore die kostenlose App „Downloader“ (AFTVnews) installieren.</li>
+              <li>Einstellungen → Mein Fire TV → Entwickleroptionen → Apps unbekannter Herkunft: Downloader erlauben. Falls die Entwickleroptionen fehlen: unter Mein Fire TV → Info 7× auf den Gerätenamen klicken.</li>
+              <li>Downloader öffnen, 8832421 ins Adressfeld eingeben, Go, dann Installieren.</li>
+            </ol>
+            <p class="muted">Der Kurzlink <a href="https://aftv.news/8832421">aftv.news/8832421</a> führt zu <a href="downloads/PluuuPlayer-Android.apk">downloads/PluuuPlayer-Android.apk</a>.</p>
+          </div>
+          <div class="firetv-code">
+            <p class="kicker">Downloader-Code</p>
+            <p class="firetv-digits" id="firetv-code">8832421</p>
+            <button class="btn btn-gold" type="button" data-copy="firetv-code">Code kopieren</button>
+            <p class="muted">Version 0.20.1</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="luecken">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Ehrlich gesagt</p>
+          <h2>Bekannte Lücken</h2>
+          <p>Was der Quellcode nicht kann, oder nur eingeschränkt.</p>
+        </div>
+        <div class="faq reveal">
+          <details open>
+            <summary>Untertitel</summary>
+            <p>Auf Apple-Geräten zeigt ASS Farben, Schnitt und die Lage oben, mittig oder unten. Freie Positionierung und Animationen fehlen dort. Unter Windows bleiben Farben und Lage aus ASS erhalten. Im Bild-in-Bild-Fenster der iPhone-App fehlen Untertitel, so steht es in der Apple-Beschreibung zum Code.</p>
+          </details>
+          <details>
+            <summary>Spulen bei manchen Online-Quellen</summary>
+            <p>Online-Quellen ohne Unterstützung für Teilabrufe lassen sich nur in der umgewandelten Fassung des Servers spulen.</p>
+          </details>
+          <details>
+            <summary>Musik, Downloads und Aufnahmen</summary>
+            <p>Es gibt keinen Musikmodus. Musikmediatheken und reine Musik-Playlists spielt die App nicht. Downloads fehlen auf Apple TV. Die lokale Aufnahme eines Senders, wenn der Benutzer auf dem Server nicht aufnehmen darf, gibt es nur unter Windows.</p>
+          </details>
+          <details>
+            <summary>Android und echte Geräte</summary>
+            <p>Der Android-Code enthält die genannten Funktionen. Die Android-Beschreibung im Repository sagt, die Fassung sei noch auf keinem echten Gerät gelaufen. Offen sind dort unter anderem Dolby Vision, HDR, Durchreichen an einen Receiver und Live-TV mit einem echten Anbieter.</p>
+          </details>
+          <details>
+            <summary>Signatur, Tracker und Windows-Download</summary>
+            <p>Die IPA ist unsigniert. Mit kostenloser Apple-ID muss sie alle 7 Tage neu signiert werden. Die Windows-Datei ist ebenfalls unsigniert. Fehlt die Client-ID eines Trackers in der gebauten App, bleibt der Dienst „noch nicht freigeschaltet“.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Pluuu Player ist eine unabhängige App und steht in keiner Verbindung zu Jellyfin. Jellyfin ist ein eigenes Projekt, diese Seite gehört nicht dazu.</p>
+      <nav class="footer-links" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="https://github.com/vyrex3x/PluuuPlayer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
