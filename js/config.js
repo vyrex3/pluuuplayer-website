@@ -19,15 +19,15 @@ window.PLUUU_DOWNLOADS = {
   android: {
     url: "https://github.com/vyrex3/pluuuplayer-website/releases/latest/download/PluuuPlayer-Android.apk",
     filename: "PluuuPlayer-Android.apk",
-    version: "0.23.0",
+    version: "0.23.1",
     bytes: 10634777,
     available: true
   },
   windows: {
     url: "https://github.com/vyrex3/pluuuplayer-website/releases/latest/download/PluuuPlayer-Windows.exe",
     filename: "PluuuPlayer-Windows.exe",
-    version: "0.23.0",
-    bytes: 113502589,
+    version: "0.23.1",
+    bytes: 113502606,
     sizeText: "108,2 MB",
     available: true
   }
