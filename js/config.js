@@ -5,14 +5,14 @@ window.PLUUU_DOWNLOADS = {
   ios: {
     url: "https://github.com/vyrex3/pluuuplayer-website/releases/latest/download/PluuuPlayer-iOS.ipa",
     filename: "PluuuPlayer-iOS.ipa",
-    version: "0.23.0",
+    version: "0.23.1",
     bytes: 18294497,
     available: true
   },
   appletv: {
     url: "https://github.com/vyrex3/pluuuplayer-website/releases/latest/download/PluuuPlayer-AppleTV.ipa",
     filename: "PluuuPlayer-AppleTV.ipa",
-    version: "0.23.0",
+    version: "0.23.1",
     bytes: 19124848,
     available: true
   },
